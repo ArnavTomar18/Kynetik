@@ -1,4 +1,4 @@
-import {useState,useEffect,useRef,lazy,Suspense} from 'react'
+﻿import {useState,useEffect,useRef,lazy,Suspense} from 'react'
 import {MotionConfig,motion} from 'framer-motion'
 import {Sun,Moon,X,Maximize2} from 'lucide-react'
 import {SCREENS,HERO,STORES,FLOW,DOCS} from './data'
@@ -18,8 +18,8 @@ function Hero(){
     <p>Meet Kynetik. Record runs, walks and rides, log strength sessions and train at home with camera-guided pose feedback, all in one Android app.</p>
     <div className="btns"><a className="btn pri" href="#explore">Explore Kynetik</a><a className="btn" href="#how">Discover the experience</a></div></div>
     <div className="stage" onPointerDown={e=>down.current=e.clientX} onPointerUp={()=>down.current=null} onPointerMove={e=>{if(down.current!=null){drag.current.y+=(e.clientX-down.current)*.01;down.current=e.clientX}}}>
-      {ok?<Suspense fallback={null}><Phone3D src={`/tex/${HERO[i]}.webp`} scroll={scroll} drag={drag}/></Suspense>
-        :<div className="cssphone"><div className="frame" style={{width:260}}><img src={`/tex/${HERO[i]}.webp`} alt="Kynetik app screen"/></div></div>}
+      {ok?<Suspense fallback={null}><Phone3D src={`./tex/${HERO[i]}.webp`} scroll={scroll} drag={drag}/></Suspense>
+        :<div className="cssphone"><div className="frame" style={{width:260}}><img src={`./tex/${HERO[i]}.webp`} alt="Kynetik app screen"/></div></div>}
       <div className="chip" style={{top:'12%',left:0}}>Distance<b>5.2 km</b>demo value</div>
       <div className="chip" style={{top:'46%',right:0,animationDelay:'-2s'}}>Streak<b>4 days</b>demo value</div>
       <div className="chip" style={{bottom:'12%',left:'4%',animationDelay:'-4s'}}>Weekly goal<b>62%</b>demo value</div>
@@ -29,7 +29,7 @@ function Hero(){
 
 function Explorer(){
   const[id,setId]=useState('home-dark');const[t,setT]=useState('dark');const[big,setBig]=useState(false)
-  const cur=SCREENS.find(s=>s[0]===id);const src=`/screens/${sc(id,t)}.webp`
+  const cur=SCREENS.find(s=>s[0]===id);const src=`./screens/${sc(id,t)}.webp`
   return <section id="explore"><div className="wrap">
     <h2>Explore the app,<br/>screen by screen.</h2>
     <p className="muted">Real screenshots from the Android app. This is a viewer, not a working copy. Scroll inside the phone to see the full screen.</p>
@@ -52,16 +52,16 @@ function Features(){
   const bars=[40,65,50,85,60,95,70]
   return <section id="features"><div className="wrap"><h2>Four ways to move.</h2>
     <Story title="Run, walk, cycle" text="Pick an activity and start. A foreground location service records time, distance, smoothed pace and route while the session runs, and the session is saved on your phone first." note="Illustrative route animation. Location is used only while a tracked session is active."><div className="viz"><svg viewBox="0 0 360 200" role="img" aria-label="Animated example route"><path d={route} fill="none" stroke="var(--b)" strokeWidth="8" strokeLinecap="round"/><path d={route} fill="none" stroke="var(--c)" strokeWidth="4" strokeLinecap="round" strokeDasharray="8 10"/><circle r="9" fill="var(--a)"><animateMotion dur="6s" repeatCount="indefinite" path={route}/></circle></svg></div></Story>
-    <Story r title="Gym log" text="Log exercises, sets, weight, reps and effort, save templates for repeat sessions and use the built-in rest timer. Gym time counts toward duration and activity totals, not distance." note="See the Gym log screen in the explorer above."><img className="frame" style={{width:260,margin:'auto',display:'block'}} src="/screens/gym.webp" alt="Kynetik gym log screen" loading="lazy"/></Story>
+    <Story r title="Gym log" text="Log exercises, sets, weight, reps and effort, save templates for repeat sessions and use the built-in rest timer. Gym time counts toward duration and activity totals, not distance." note="See the Gym log screen in the explorer above."><img className="frame" style={{width:260,margin:'auto',display:'block'}} src="./screens/gym.webp" alt="Kynetik gym log screen" loading="lazy"/></Story>
     <Story title="Pose Coach" text="Open a home workout and the camera gives movement cues and repetition counts using on-device landmark detection. Frames stay on your phone. Counts are estimates and you can correct them." note="Illustrative skeleton animation, not a recording. Automatic counting is not available for every movement, and Pose Coach is not a safety supervisor."><div className="viz"><svg viewBox="0 0 200 220" style={{maxHeight:300}} role="img" aria-label="Illustrative skeleton"><g className="rep" stroke="var(--c)" strokeWidth="3" strokeLinecap="round"><path d="M100 50V110M100 110L115 150L100 195M100 70L78 95L108 100"/><circle cx="100" cy="32" r="14" fill="none"/>{[[100,55],[100,110],[115,150],[100,195],[78,95],[108,100]].map((p,k)=><circle key={k} cx={p[0]} cy={p[1]} r="5" fill="var(--a)" stroke="none"/>)}</g></svg></div></Story>
     <Story r title="Analytics" text="Switch between Day, Week, Month and Lifetime. See distance, duration, pace, streaks and a comparison with the previous period, all calculated from your saved activities." note="Chart shows demonstration values only."><div className="viz"><div className="bars" aria-hidden>{bars.map((b,k)=><i key={k} style={{height:b+'%',animationDelay:k*.1+'s'}}/>)}</div></div></Story>
   </div></section>
 }
 
 function Themes(){
-  const sw=[['Light','Clear · minimal','#f6f8ff',['#1a5fe0','#6b4fe0']],['Gen-Z','Cobalt · pop art','#0a0a12',['#8fd000','#ff00a8']]]
+  const sw=[['Light','Clear Â· minimal','#f6f8ff',['#1a5fe0','#6b4fe0']],['Gen-Z','Cobalt Â· pop art','#0a0a12',['#8fd000','#ff00a8']]]
   return <section id="themes"><div className="wrap"><h2>Four looks.</h2><p className="muted">Dark and Warm are real screenshots. Light and Gen-Z are colour previews built from the app's theme palette.</p>
-    <div className="themes">{[['Dark','settings-dark'],['Warm','settings-warm']].map(([n,s])=><figure key={n} style={{margin:0}}><div className="frame" style={{width:200,height:300,overflow:'hidden'}}><img src={`/screens/${s}.webp`} alt={`${n} theme settings`} loading="lazy"/></div><figcaption>{n} (screenshot)</figcaption></figure>)}
+    <div className="themes">{[['Dark','settings-dark'],['Warm','settings-warm']].map(([n,s])=><figure key={n} style={{margin:0}}><div className="frame" style={{width:200,height:300,overflow:'hidden'}}><img src={`./screens/${s}.webp`} alt={`${n} theme settings`} loading="lazy"/></div><figcaption>{n} (screenshot)</figcaption></figure>)}
       {sw.map(([n,d,bg,c])=><figure key={n} style={{margin:0}}><div className="sw" style={{background:bg,color:n==='Light'?'#0b1226':'#fff',width:200,height:300}}><span>{c.map(x=><i key={x} style={{background:x}}/>)}</span><b>{n}</b><small>{d}</small></div><figcaption>{n} (colour preview)</figcaption></figure>)}</div></div></section>
 }
 
@@ -96,7 +96,7 @@ const PAGES={
 function Legal({id}){
   const e=LEGAL.find(l=>l[0]===id)
   return <main className="wrap legal"><a href="#/legal">&larr; Legal centre</a>
-    {e?<><h2 style={{marginTop:16}}>{e[1]}</h2><p className="muted">Effective December 15, 2026 · {e[2]}</p>{PAGES[id]}</>
+    {e?<><h2 style={{marginTop:16}}>{e[1]}</h2><p className="muted">Effective December 15, 2026 Â· {e[2]}</p>{PAGES[id]}</>
     :<><h2 style={{marginTop:16}}>Legal centre</h2><div className="lgrid">{LEGAL.map(l=><a key={l[0]} href={'#/legal/'+l[0]}>{l[1]}<small>{l[2]}</small></a>)}</div><p className="note">No refund or subscription policy is published because Kynetik has no paid plans.</p></>}</main>
 }
 
@@ -105,10 +105,11 @@ export default function App(){
   useEffect(()=>{document.documentElement.dataset.theme=th;try{localStorage.setItem('k-theme',th)}catch{}},[th])
   const h=useHash();const legal=h.startsWith('#/legal')
   return <MotionConfig reducedMotion="user">
-    <nav><div className="wrap"><a className="logo" href="#top" onClick={()=>{if(legal)location.hash=''}}><img src="/icon.png" alt=""/>Kynetik</a>
+    <nav><div className="wrap"><a className="logo" href="#top" onClick={()=>{if(legal)location.hash=''}}><img src="./icon.png" alt=""/>Kynetik</a>
       <div className="links">{[['features','Features'],['explore','Explore'],['how','How it works'],['themes','Themes'],['stores','Stores'],['docs','Docs']].map(([i,n])=><a key={i} href={legal?'#'+i:'#'+i} onClick={()=>legal&&(location.hash='#'+i)}>{n}</a>)}<a href="#/legal">Legal</a></div>
       <button className="ico" aria-label={`Switch to ${th==='dark'?'light':'dark'} mode`} onClick={()=>setTh(th==='dark'?'light':'dark')}>{th==='dark'?<Sun size={16}/>:<Moon size={16}/>}</button></div></nav>
     {legal?<Legal id={h.split('/')[2]}/>:<><Hero/><Explorer/><Features/><Themes/><How/><Stores/><Docs/></>}
-    <footer><div className="wrap">Bala Fitness (Kynetik) · {MAIL} · <a href="#/legal">Legal centre</a><br/>Kynetik is a fitness aid, not medical care. Version 0.1.0, in development.</div></footer>
+    <footer><div className="wrap">Bala Fitness (Kynetik) Â· {MAIL} Â· <a href="#/legal">Legal centre</a><br/>Kynetik is a fitness aid, not medical care. Version 0.1.0, in development.</div></footer>
   </MotionConfig>
 }
+

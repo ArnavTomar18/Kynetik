@@ -1,4 +1,4 @@
-import {Canvas,useFrame,useLoader} from '@react-three/fiber'
+﻿import {Canvas,useFrame,useLoader} from '@react-three/fiber'
 import {TextureLoader,SRGBColorSpace} from 'three'
 import {useRef} from 'react'
 function Phone({src,scroll,drag}){
@@ -20,3 +20,4 @@ export default function Phone3D(p){
     <ambientLight intensity={.7}/><directionalLight position={[3,3,4]} intensity={2.2}/><Phone {...p}/>
   </Canvas>
 }
+

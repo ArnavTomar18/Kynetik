@@ -1,4 +1,4 @@
-export const SCREENS=[
+﻿export const SCREENS=[
 ['welcome','Sign in','Google sign-in is the entry point. Workouts stay on the device and sync to your account.'],
 ['home-dark','Home','Weekly goal, streaks, recent activity and quick actions.'],
 ['track-dark','Track','Choose Run, Walk or Cycle, or open Gym log and the Home workout library.'],
@@ -36,3 +36,4 @@ export const DOCS=[
 ['faq','FAQ',FAQ.map(f=>f[0]+' '+f[1]).join(' ')],
 ['roadmap','Product roadmap','Available: none in a released build yet. In progress: public legal pages, store media, real-device testing of GPS, camera, sync and reminders. Planned: store submissions. Under consideration: payments, which need a business decision first.'],
 ['release','Release notes','0.1.0 (development): tracking, gym log, home workouts with Pose Coach, analytics, reminders, push registration, sync and consent recording. Not published to any store. Export and import of data are shown as "coming in a later update" in the app.']]
+
