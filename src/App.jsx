@@ -1,4 +1,4 @@
-﻿import {useState,useEffect,useRef,lazy,Suspense} from 'react'
+import {useState,useEffect,useRef,lazy,Suspense} from 'react'
 import {MotionConfig,motion} from 'framer-motion'
 import {Sun,Moon,X,Maximize2} from 'lucide-react'
 import {SCREENS,HERO,STORES,FLOW,DOCS} from './data'
@@ -59,7 +59,7 @@ function Features(){
 }
 
 function Themes(){
-  const sw=[['Light','Clear · minimal','#f6f8ff',['#1a5fe0','#6b4fe0']],['Gen-Z','Cobalt · pop art','#0a0a12',['#8fd000','#ff00a8']]]
+  const sw=[['Light','Clear \u00B7 minimal','#f6f8ff',['#1a5fe0','#6b4fe0']],['Gen-Z','Cobalt \u00B7 pop art','#0a0a12',['#8fd000','#ff00a8']]]
   return <section id="themes"><div className="wrap"><h2>Four looks.</h2><p className="muted">Dark and Warm are real screenshots. Light and Gen-Z are colour previews built from the app's theme palette.</p>
     <div className="themes">{[['Dark','settings-dark'],['Warm','settings-warm']].map(([n,s])=><figure key={n} style={{margin:0}}><div className="frame" style={{width:200,height:300,overflow:'hidden'}}><img src={`./screens/${s}.webp`} alt={`${n} theme settings`} loading="lazy"/></div><figcaption>{n} (screenshot)</figcaption></figure>)}
       {sw.map(([n,d,bg,c])=><figure key={n} style={{margin:0}}><div className="sw" style={{background:bg,color:n==='Light'?'#0b1226':'#fff',width:200,height:300}}><span>{c.map(x=><i key={x} style={{background:x}}/>)}</span><b>{n}</b><small>{d}</small></div><figcaption>{n} (colour preview)</figcaption></figure>)}</div></div></section>
@@ -96,7 +96,7 @@ const PAGES={
 function Legal({id}){
   const e=LEGAL.find(l=>l[0]===id)
   return <main className="wrap legal"><a href="#/legal">&larr; Legal centre</a>
-    {e?<><h2 style={{marginTop:16}}>{e[1]}</h2><p className="muted">Effective December 15, 2026 · {e[2]}</p>{PAGES[id]}</>
+    {e?<><h2 style={{marginTop:16}}>{e[1]}</h2><p className="muted">Effective December 15, 2026 &middot; {e[2]}</p>{PAGES[id]}</>
     :<><h2 style={{marginTop:16}}>Legal centre</h2><div className="lgrid">{LEGAL.map(l=><a key={l[0]} href={'#/legal/'+l[0]}>{l[1]}<small>{l[2]}</small></a>)}</div><p className="note">No refund or subscription policy is published because Kynetik has no paid plans.</p></>}</main>
 }
 
@@ -109,7 +109,7 @@ export default function App(){
       <div className="links">{[['features','Features'],['explore','Explore'],['how','How it works'],['themes','Themes'],['stores','Stores'],['docs','Docs']].map(([i,n])=><a key={i} href={legal?'#'+i:'#'+i} onClick={()=>legal&&(location.hash='#'+i)}>{n}</a>)}<a href="#/legal">Legal</a></div>
       <button className="ico" aria-label={`Switch to ${th==='dark'?'light':'dark'} mode`} onClick={()=>setTh(th==='dark'?'light':'dark')}>{th==='dark'?<Sun size={16}/>:<Moon size={16}/>}</button></div></nav>
     {legal?<Legal id={h.split('/')[2]}/>:<><Hero/><Explorer/><Features/><Themes/><How/><Stores/><Docs/></>}
-    <footer><div className="wrap">Bala Fitness (Kynetik) · {MAIL} · <a href="#/legal">Legal centre</a><br/>Kynetik is a fitness aid, not medical care. Version 0.1.0, in development.</div></footer>
+    <footer><div className="wrap">Bala Fitness (Kynetik) &middot; {MAIL} &middot; <a href="#/legal">Legal centre</a><br/>Kynetik is a fitness aid, not medical care. Version 0.1.0, in development.</div></footer>
   </MotionConfig>
 }
 
