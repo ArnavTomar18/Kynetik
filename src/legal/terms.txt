@@ -1,0 +1,35 @@
+Effective date: December 15, 2026
+
+These Terms & Conditions ("Terms") govern your use of Bala Fitness (Kynetik) ("Kynetik," "we," "us," or "our"). By selecting the separate acceptance box and continuing, you agree to these Terms and the Privacy Policy. If you do not agree, do not proceed into the app.
+
+1. Eligibility and account
+You must be at least 13 years old to use the app. You are responsible for providing accurate information, protecting access to your Google account and device, and activity performed through your account. If you suspect unauthorized access, email kynetik.balafitness@gmail.com. One person must not impersonate another person or use the service for unlawful purposes.
+
+2. Fitness information is not medical care
+Kynetik is a general fitness and record-keeping tool. It is not a doctor, medical device, diagnostic system, rehabilitation service, or substitute for advice from a qualified health professional. Exercise instructions, pose feedback, repetition counts, pace, distance, calorie values, analytics, and goals may be incomplete or wrong. They are not guarantees of results or safety. Consult a qualified professional before beginning or changing an exercise program, especially if you have an injury, health condition, pregnancy, or other concern. Stop exercising and seek appropriate help if you feel pain, dizziness, breathing difficulty, or other alarming symptoms.
+
+3. Safe use and device setup
+You choose whether, when, and how to exercise. Check that your surroundings, equipment, camera placement, and workout surface are safe. Use GPS only when appropriate and comply with local laws and property restrictions. You are responsible for granting or denying camera, location, and notification permissions. Pose Coach can miss movements or count repetitions incorrectly; it must not be relied upon to supervise you or prevent injury.
+
+4. User content and records
+You retain your rights in information you enter. You authorize us to host, process, transmit, back up, and display that information only as needed to provide, secure, and improve the app's functions described in the Privacy Policy. You must not submit content that is unlawful, abusive, deceptive, or infringes another person's rights. You are responsible for keeping copies of information you need; the app is not a guaranteed archival service.
+
+5. Acceptable use
+You must not probe, disrupt, overload, reverse engineer, or attempt unauthorized access to the app, backend, database, notification services, or another user's account; bypass access controls; distribute malware; or use the app in a way that violates law or harms others. You must not use automated means to abuse service endpoints or attempt to obtain other users' personal information.
+
+6. Ownership and limited permission
+The app's software, design, branding, and materials are owned by Kynetik or its licensors and are protected by applicable intellectual-property laws. We grant you a limited, personal, non-exclusive, non-transferable, revocable permission to use the app for lawful personal fitness purposes, subject to these Terms. No ownership is transferred to you.
+
+7. Third-party services and availability
+Sign-in, hosting, database, maps, location, and push notifications may depend on third-party services. Those services may change, be unavailable, or apply their own terms and privacy policies. We may update, suspend, or discontinue features to maintain or protect the service. We do not guarantee uninterrupted availability, error-free operation, complete synchronization, precise GPS measurements, or successful notification delivery.
+
+8. Suspension and termination
+You may stop using the app at any time and may request account deletion as described in the Privacy Policy. We may restrict or suspend access where reasonably necessary to protect users or systems, address suspected misuse, comply with law, or maintain service security. When an account is deleted, account-linked information is handled according to the Privacy Policy and applicable retention obligations.
+
+9. Disclaimers and limits
+To the extent permitted by applicable law, the app is provided "as is" and "as available," without warranties that cannot legally be excluded. To the extent permitted by law, Kynetik is not liable for indirect, incidental, special, consequential, or punitive loss, or loss of data, profits, or opportunity arising from use or inability to use the app. Nothing in these Terms excludes liability or consumer rights that applicable law does not allow us to exclude or limit. You remain responsible for your exercise decisions and personal safety.
+
+10. Changes, governing rules, and contact
+We may update these Terms as the service evolves. We will show the current version and effective date in the app and request renewed acceptance when a material update requires it. Applicable consumer protections and mandatory laws in your place of residence continue to apply. For questions, complaints, or account requests, email kynetik.balafitness@gmail.com.
+
+Terms version: 2026-12-15
