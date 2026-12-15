@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bala Fitness (Kynetik) — Outdoor Activity, Strength &amp; AI Pose Coach</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #22c55e; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; }
+    header { max-width: 1000px; margin: 0 auto; padding: 52px 20px 32px; text-align: center; }
+    .badge { display: inline-block; background: rgba(34,197,94,0.15); color: var(--accent); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 2.4rem; margin-bottom: 12px; }
+    p.lead { color: var(--muted); max-width: 700px; margin: 0 auto 28px; font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 20px; }
+    .btn { background: var(--card); color: var(--text); text-decoration: none; padding: 12px 20px; border-radius: 10px; border: 1px solid #334155; font-weight: 600; font-size: 0.94rem; transition: 0.2s; }
+    .btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .btn.primary { background: var(--accent); color: #052e16; border: none; }
+    section { max-width: 1000px; margin: 0 auto; padding: 36px 20px; }
+    h2 { font-size: 1.55rem; margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: var(--card); padding: 20px; border-radius: 12px; border: 1px solid #334155; }
+    .card h3 { color: var(--accent); margin-bottom: 8px; font-size: 1.08rem; }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    .store-card { background: var(--card); padding: 18px 20px; border-radius: 12px; border: 1px solid #334155; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+    .store-name { font-weight: 700; font-size: 1.02rem; color: var(--text); }
+    .store-status { display: inline-block; align-self: flex-start; font-size: 0.8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: rgba(148,163,184,0.15); color: var(--muted); }
+    .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+    .screens img { width: 100%; border-radius: 14px; border: 1px solid #334155; background: var(--card); }
+    footer { text-align: center; padding: 40px 20px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #1e293b; margin-top: 40px; }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="badge">Android Fitness &amp; Coaching App</span>
+  <h1>Bala Fitness (Kynetik)</h1>
+  <p class="lead">A native Android fitness tracker for outdoor GPS activity, strength workout logging, and on-device AI Pose Coach repetition counting with cloud sync.</p>
+  <div class="cta-row">
+    <a class="btn primary" href="#stores">View Store Availability</a>
+    <a class="btn" href="kynetik-legal/privacy.html">Privacy Policy</a>
+    <a class="btn" href="kynetik-legal/terms.html">Terms &amp; Conditions</a>
+  </div>
+</header>
+
+<section>
+  <h2>How Bala Fitness (Kynetik) Works</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Account &amp; Profile Setup</h3>
+      <p>Sign in with Google and configure your fitness profile, goals, and activity baseline with explicit Privacy Policy and Terms consent.</p>
+    </div>
+    <div class="card">
+      <h3>2. Outdoor GPS Activity</h3>
+      <p>Track walks and runs with real-time distance, pace, calorie estimates, and route mapping—active strictly while you run a session.</p>
+    </div>
+    <div class="card">
+      <h3>3. On-Device AI Pose Coach</h3>
+      <p>Use your camera for real-time posture guidance and rep counting. All video frames are processed locally on your phone and never uploaded.</p>
+    </div>
+    <div class="card">
+      <h3>4. Strength Logs &amp; Cloud Sync</h3>
+      <p>Log exercises, sets, reps, weights, and perceived exertion with local offline storage, HTTPS cloud backup, and smart reminders.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>App Screenshots</h2>
+  <div class="screens">
+    <!-- Add your app screenshots into a 'screenshots/' folder in the root of this repo -->
+    <img src="screenshots/screen-1.png" alt="Home Dashboard &amp; Activity Summary" />
+    <img src="screenshots/screen-2.png" alt="AI Pose Coach Repetition Counter" />
+    <img src="screenshots/screen-3.png" alt="Outdoor GPS Route Tracker" />
+    <img src="screenshots/screen-4.png" alt="Strength Workout Log &amp; Analytics" />
+  </div>
+</section>
+
+<section id="stores">
+  <h2>App Store Distribution</h2>
+  <div class="grid">
+    <div class="store-card">
+      <div class="store-name">Samsung Galaxy Store</div>
+      <span class="store-status">Coming soon</span>
+    </div>
+    <div class="store-card">
+      <div class="store-name">OPPO / OnePlus / Realme App Market</div>
+      <span class="store-status">Coming soon</span>
+    </div>
+    <div class="store-card">
+      <div class="store-name">Xiaomi GetApps</div>
+      <span class="store-status">Coming soon</span>
+    </div>
+    <div class="store-card">
+      <div class="store-name">Vivo V-Appstore</div>
+      <span class="store-status">Coming soon</span>
+    </div>
+    <div class="store-card">
+      <div class="store-name">Indus Appstore</div>
+      <span class="store-status">Coming soon</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bala Fitness (Kynetik) • Developed by Arnav Tomar (Bhopal, Madhya Pradesh, India)</p>
+  <p style="margin-top:8px;">
+    <a href="kynetik-legal/privacy.html">Privacy Policy</a> •
+    <a href="kynetik-legal/terms.html">Terms &amp; Conditions</a> •
+    <a href="mailto:kynetik.balafitness@gmail.com">kynetik.balafitness@gmail.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
