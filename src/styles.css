@@ -47,8 +47,6 @@ nav .links a{text-decoration:none;color:var(--m);white-space:nowrap}nav .links a
 .rep{transform-origin:50% 100%;animation:rep 2.4s ease-in-out infinite}
 @keyframes rep{50%{transform:scaleY(.82)}}
 .themes{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;align-items:flex-start}
-.sw{width:260px;height:300px;border-radius:24px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--b)}
-.sw span{display:flex;height:34px;border-radius:10px;overflow:hidden;margin-bottom:10px}.sw span i{flex:1}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px}
 .node{position:relative;border:1px solid var(--b);background:var(--s);color:var(--t);padding:18px 12px;border-radius:16px;margin:14px;text-align:center;font-weight:600}
 .node::after{content:"";position:absolute;right:-16px;top:50%;width:16px;border-top:2px dashed var(--c);animation:dash 1s linear infinite}
