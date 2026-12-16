@@ -8,6 +8,7 @@ const Phone3D=lazy(()=>import('./Phone3D'))
 const gl=()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch{return false}}
 const sc=(id,t)=>id.endsWith('-dark')?id.replace('-dark',t==='warm'?'-warm':'-dark'):id
 const gymImage=theme=>theme==='dark'?'./screens/gym-dark.png':'./screens/gym.webp'
+const APK_URL=`${import.meta.env.BASE_URL}downloads/app-release.apk`
 const useHash=()=>{const[h,s]=useState(location.hash);useEffect(()=>{const f=()=>{s(location.hash);if(/^#\/legal/.test(location.hash))scrollTo(0,0)};addEventListener('hashchange',f);return()=>removeEventListener('hashchange',f)},[]);return h}
 
 function Hero(){
@@ -17,7 +18,7 @@ function Hero(){
   return <header className="hero" id="top"><div className="wrap">
     <div><h1>Your body.<br/>Your data.<br/>Your evolution.</h1>
     <p>Meet Kynetik. Record runs, walks and rides, log strength sessions and train at home with camera-guided pose feedback, all in one Android app.</p>
-    <div className="btns"><a className="btn pri" href="#explore">Explore Kynetik</a><a className="btn" href="#how">Discover the experience</a></div></div>
+    <div className="btns"><a className="btn pri" href={APK_URL} download>Download Android APK</a><a className="btn" href="#explore">Explore Kynetik</a><a className="btn" href="#how">Discover the experience</a></div></div>
     <div className="stage" onPointerDown={e=>down.current=e.clientX} onPointerUp={()=>down.current=null} onPointerMove={e=>{if(down.current!=null){drag.current.y+=(e.clientX-down.current)*.01;down.current=e.clientX}}}>
       {ok?<Suspense fallback={null}><Phone3D src={`./tex/${HERO[i]}.webp`} scroll={scroll} drag={drag}/></Suspense>
         :<div className="cssphone"><div className="frame" style={{width:260}}><img src={`./tex/${HERO[i]}.webp`} alt="Kynetik app screen"/></div></div>}
@@ -74,7 +75,7 @@ function How(){
 
 const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Kynetik is available here as a direct Android APK download. It is not yet published on any app store, and no store has approved it.</p>
   <div className="stores">
-    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Android APK</h3><small>Direct download</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href="./downloads/app-release.apk" download>Download APK</a><p className="note">Android may ask you to allow installs from your browser. Only install apps you trust.</p></div>
+    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Android APK</h3><small>Direct download</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href={APK_URL} download>Download APK</a><p className="note">Android may ask you to allow installs from your browser. Only install apps you trust.</p></div>
     {STORES.map(s=><div className="store" key={s}><h3 style={{fontSize:'1.1rem'}}>{s}</h3><small>Coming soon</small><button disabled>Launch information coming soon</button></div>)}
   </div></div></section>
 
