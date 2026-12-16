@@ -8,7 +8,7 @@ const Phone3D=lazy(()=>import('./Phone3D'))
 const gl=()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch{return false}}
 const sc=(id,t)=>id.endsWith('-dark')?id.replace('-dark',t==='warm'?'-warm':'-dark'):id
 const gymImage=theme=>theme==='dark'?'./screens/gym-dark.png':'./screens/gym.webp'
-const APK_URL=`${import.meta.env.BASE_URL}downloads/app-release.apk`
+const APK_URL=`${import.meta.env.BASE_URL}downloads/Kynetik.apk`
 const useHash=()=>{const[h,s]=useState(location.hash);useEffect(()=>{const f=()=>{s(location.hash);if(/^#\/legal/.test(location.hash))scrollTo(0,0)};addEventListener('hashchange',f);return()=>removeEventListener('hashchange',f)},[]);return h}
 
 function Hero(){
