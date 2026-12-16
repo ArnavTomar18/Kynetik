@@ -75,7 +75,7 @@ function How(){
 
 const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Kynetik is available here as a direct Android APK download. It is not yet published on any app store, and no store has approved it.</p>
   <div className="stores">
-    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Android APK</h3><small>Direct download</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href={APK_URL} download>Download APK</a><p className="note">Android may ask you to allow installs from your browser. Only install apps you trust.</p></div>
+    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Direct APK download</h3><small>Download from this website</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href={APK_URL} download>Download APK file</a><p className="note">Android may ask you to allow installs from your browser. Only install apps you trust.</p></div>
     {STORES.map(s=><div className="store" key={s}><h3 style={{fontSize:'1.1rem'}}>{s}</h3><small>Coming soon</small><button disabled>Launch information coming soon</button></div>)}
   </div></div></section>
 
