@@ -30,13 +30,13 @@
 
 <br />
 
-[Explore the sections](#-explore-the-site) · [Run it locally](#-run-locally) · [Legal and support](#-legal-and-support)
+[Explore the sections](#-explore-the-site) · [Legal and support](#-legal-and-support)
 
 </div>
 
 ---
 
-> **Development status:** Kynetik is at **v0.1.0** and is **not published on any app store**. Store listings are marked “Coming soon” throughout the site. Please keep this status accurate until an official listing is live.
+> **Development status:** Kynetik is at **v0.1.0** and is available as a direct APK download from the website, but is **not published on any app store**. Store listings are marked “Coming soon” throughout the site. Please keep this status accurate until an official listing is live.
 
 ## ✨ Explore the site
 
@@ -69,34 +69,6 @@
 - **Lucide React** for icons
 - Plain CSS design tokens in `src/styles.css`—no UI framework
 
-## 🚀 Run locally
-
-You'll need **Node.js 18 or newer** and npm.
-
-```bash
-git clone https://github.com/ArnavTomar18/Kynetik.git
-cd Kynetik
-npm install
-npm run dev
-```
-
-Vite prints the local development URL after startup (usually `http://localhost:5173`).
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the local development server |
-| `npm run build` | Create the production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
-
-## 🌐 Deploy with Vercel
-
-1. Import this repository into [Vercel](https://vercel.com/).
-2. Select **Vite** or keep the detected defaults.
-3. Use `npm run build` as the build command and `dist` as the output directory.
-4. Deploy. Future pushes to the configured production branch can trigger deployments.
-
-The site uses hash-based routes, including `#/legal/privacy`, so it does not require custom route rewrites.
-
 ## 🗂️ Project layout
 
 ```text
@@ -105,6 +77,7 @@ Kynetik/
 ├── public/
 │   ├── icon.png
 │   ├── favicon.png
+│   ├── downloads/              # Direct Android APK download
 │   ├── screens/                # App screenshots used by the site
 │   └── tex/                    # Cropped screenshots used as 3D textures
 ├── src/
@@ -161,7 +134,7 @@ Keep the site honest and aligned with the product:
 
 - **Contact:** [kynetik.balafitness@gmail.com](mailto:kynetik.balafitness@gmail.com)
 - **Grievance Officer:** Arnav Tomar, Developer and Grievance Officer, Bala Fitness (Kynetik), Bhopal, Madhya Pradesh, India.
-- **Public Privacy Policy URL (to be published):** [https://arnavtomar18.github.io/kynetik/kynetik-legal/privacy.html](https://arnavtomar18.github.io/kynetik/kynetik-legal/privacy.html)
+- **Public Privacy Policy URL (to be published):** [https://arnavtomar18.github.io/Kynetik/#/legal/privacy](https://arnavtomar18.github.io/Kynetik/#/legal/privacy)
 - **Policy and Terms version:** 2026-12-15
 
 Before any app-store submission, confirm that the public policy URL is live, provide an external account-deletion page if required by the store, and review the laws in each launch country. These documents are not a compliance certificate.

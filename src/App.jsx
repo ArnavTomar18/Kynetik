@@ -72,8 +72,11 @@ function How(){
     <div className="detail" aria-live="polite"><h3>{FLOW[n][0]}</h3><p className="muted">{FLOW[n][1]}</p></div></div></section>
 }
 
-const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Launch information coming soon. Kynetik is not yet published on any store, and no store has approved it.</p>
-  <div className="stores">{STORES.map(s=><div className="store" key={s}><h3 style={{fontSize:'1.1rem'}}>{s}</h3><small>Coming soon</small><button disabled>Launch information coming soon</button></div>)}</div></div></section>
+const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Kynetik is available here as a direct Android APK download. It is not yet published on any app store, and no store has approved it.</p>
+  <div className="stores">
+    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Android APK</h3><small>Direct download</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href="./downloads/app-release.apk" download>Download APK</a><p className="note">Android may ask you to allow installs from your browser. Only install apps you trust.</p></div>
+    {STORES.map(s=><div className="store" key={s}><h3 style={{fontSize:'1.1rem'}}>{s}</h3><small>Coming soon</small><button disabled>Launch information coming soon</button></div>)}
+  </div></div></section>
 
 function Docs(){
   const[q,setQ]=useState('');const[p,setP]=useState(0)
