@@ -73,8 +73,9 @@ function How(){
     <div className="detail" aria-live="polite"><h3>{FLOW[n][0]}</h3><p className="muted">{FLOW[n][1]}</p></div></div></section>
 }
 
-const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Kynetik is available here as a direct Android APK download. It is not yet published on any app store, and no store has approved it.</p>
+const Stores=()=><section id="stores"><div className="wrap"><h2>Where to get it.</h2><p className="muted">Kynetik is available on Uptodown and as a direct Android APK download.</p>
   <div className="stores">
+    <div className="store"><h3 style={{fontSize:'1.1rem'}}>Uptodown</h3><small>1st approved store</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href="https://kynetik.en.uptodown.com/android" target="_blank" rel="noreferrer">Get Kynetik on Uptodown</a></div>
     <div className="store"><h3 style={{fontSize:'1.1rem'}}>Direct APK download</h3><small>Download from this website (to android phone)</small><a className="btn pri" style={{display:'block',textAlign:'center'}} href={APK_URL} download>Download APK file</a><p className="note">Android may ask you to allow installs from your browser. this is an android app only.</p></div>
     {STORES.map(s=><div className="store" key={s}><h3 style={{fontSize:'1.1rem'}}>{s}</h3><small>Coming soon</small><button disabled>Launch information coming soon</button></div>)}
   </div></div></section>

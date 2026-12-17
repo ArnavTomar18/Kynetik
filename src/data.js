@@ -9,7 +9,7 @@
 ['analytics-week-dark','Analytics','Day, Week, Month and Lifetime summaries, compared with the previous period.'],
 ['settings-dark','Settings','Themes, fonts, units, reminders and data controls.']]
 export const HERO=['home-dark','track-dark','analytics-week-dark','settings-dark']
-export const STORES=['Samsung Galaxy Store','Xiaomi GetApps','OPPO / OnePlus / Realme App Market','Vivo V-Appstore','Google Play','Amazon Appstore','Huawei AppGallery']
+export const STORES=['Samsung Galaxy Store','Xiaomi GetApps','Vivo V-Appstore','Google Play','Amazon Appstore','Huawei AppGallery']
 export const FLOW=[
 ['You','Start a run, log a lift or open Pose Coach. Permissions (location, camera, notifications) are asked only when you use that feature.'],
 ['Kynetik app','A native Android app. Screens read from the phone first, so saving a workout works offline.'],
